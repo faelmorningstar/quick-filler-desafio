@@ -11,6 +11,15 @@ https://quick-filler-desafio-aua5.onrender.com
 A hospedagem gratuita pode levar alguns segundos para iniciar após um período
 sem acesso.
 
+![Tela de revisão do Quick Filler: PDF do cartão de ponto à esquerda, transcrição editável à direita e alertas de revisão recomendada](docs/img/quick-filler-revisao.png)
+
+<details>
+<summary>Tela inicial (envio do PDF)</summary>
+
+![Tela inicial do Quick Filler com o campo de envio do PDF e a escolha do tipo de documento](docs/img/quick-filler-envio.png)
+
+</details>
+
 ## Sobre o projeto
 
 Quick Filler realiza o ciclo completo de transformação de documentos
